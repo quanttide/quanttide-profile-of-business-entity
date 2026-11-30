@@ -3,6 +3,7 @@
 ## [Unreleased]
 
 ### Added
+- `qtclass/classroom/vibe-coding.md`：AI 编程班教学细节（一套任务两条走法）——教学细节自 brochure 归口 profile，主线仍住 brochure
 - `qtclass/learn/index.md`：实训学习业务方向档案（真实工作即课堂、学习方式、成长进度条、代金券制度、参与通道）
 - `qtclass/business/index.md`：合作方式（G 校企合作/B 企业培训与人才交付/C 个人学习）自 brochure/qtclass/index.md 迁入；qtclass 业务档案在 profile 集齐实践、招聘、合作三组
 
