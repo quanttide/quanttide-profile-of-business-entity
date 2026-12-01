@@ -2,19 +2,29 @@
 
 ## [Unreleased]
 
-### Added
-- `qtclass/classroom/vibe-coding.md`：AI 编程班教学细节（一套任务两条走法）——教学细节自 brochure 归口 profile，主线仍住 brochure
-- `qtcloud/qtcloud-market.md`：量潮营销云业务档案——四区结构、先做头脑不做手、三线联动与站点两面，关键信息提炼自 journal 2026-12-01
-- `ROADMAP.md`：档案重建路线图——按标准化单元重建各业务工作档案；qtdata/qtclass 内容将转移，qtcloud/qtconsult 按新规范建设；README 文件说明表同步
-- `qtclass/learn/index.md`：实训学习业务方向档案（真实工作即课堂、学习方式、成长进度条、代金券制度、参与通道）
-- `qtclass/business/index.md`：合作方式（G 校企合作/B 企业培训与人才交付/C 个人学习）自 brochure/qtclass/index.md 迁入；qtclass 业务档案在 profile 集齐实践、招聘、合作三组
+## [0.2.0] - 2026-12-01
 
-### Removed
-- `qtconsult/self/`（自我客户档案占位）：移除，qtconsult 档案入口同步去掉链接
-- `qtclass/course/index.md`：迁出至 gallery/qtclass/course/，作为案例仓对外展示
-- `qtclass/course/practise_ladder.md`、`qtclass/course/production-intership.md`：迁入 history/qtclass/，同实体随历史仓管理
-- 删除已迁移或过时的 qtclass 数据（courses.json、zstu-big-data、quotation）
-- 删除空档案：`qtdata/datasets.json`、`qtcloud/resources.json`（内容均为空 `records`）
+### 新增
+
+- `qtclass/vibe-coding.md`：AI 编程班招生公告——课程内容与来源、班级时间表、服务与价格、报名方式
+- `qtclass/vibe-creating-free.md`：AI 创意班免费学员招募——从文字到图像的四步实践，交成品申请
+- `qtclass/vibe-working-free.md`：AI 办公班免费学员招募——以总裁视角查运营，交付任职简报
+- `qtcloud/qtcloud-market.md`：量潮营销云业务档案——四区结构（画像、内容、渠道、活动）、先做头脑不做手、三线共用一套结构、站点两面
+- `qtconsult/README.md`：量潮咨询档案入口
+- `qtcloud/README.md`：板块占位
+
+### 变更
+
+- qtclass 档案按班次重整：只保留三份班次材料，合作方式、教学细节、实训学习等中间稿撤出；课程体系与两篇课程文档归入 gallery 与 history
+- qtdata 项目档案迁出：化妆品检测报告、服装厂问卷、ghtorrent、GitHub 活跃面板、司法文书、SEC 信贷协议、SEC 信贷清洗、USPTO 实体匹配八个项目迁至私有仓 `quanttide-tech/qtdata-private` 的 `data/profile`，并从本仓 git 历史中清除
+- 营销云站点域名补全 `quanttide.com` 后缀
+
+### 删除
+
+- 已迁移或过时的 qtclass 数据：courses.json、project/zstu-big-data.md、business/quotation.md
+- qtdata/business/quotation.md：数据服务报价档案迁出
+- 空档案：`qtdata/datasets.json`、`qtcloud/resources.json`
+- `qtconsult/self/`：自我客户档案占位移除
 
 ## [0.1.6] - 2026-08-31
 
