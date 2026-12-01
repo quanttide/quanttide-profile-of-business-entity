@@ -8,6 +8,7 @@
 - `qtclass/business/index.md`：合作方式（G 校企合作/B 企业培训与人才交付/C 个人学习）自 brochure/qtclass/index.md 迁入；qtclass 业务档案在 profile 集齐实践、招聘、合作三组
 
 ### Removed
+- `qtconsult/self/`（自我客户档案占位）：移除，qtconsult 档案入口同步去掉链接
 - `qtclass/course/index.md`：迁出至 gallery/qtclass/course/，作为案例仓对外展示
 - `qtclass/course/practise_ladder.md`、`qtclass/course/production-intership.md`：迁入 history/qtclass/，同实体随历史仓管理
 - 删除已迁移或过时的 qtclass 数据（courses.json、zstu-big-data、quotation）
