@@ -7,7 +7,7 @@
 | `index.md` | Jupyter Book 首页入口 |
 | `_config.yml` | Jupyter Book 配置（站点设置、主题等） |
 | `_toc.yml` | 目录结构配置（定义侧边栏导航） |
-| `ROADMAP.md` | 档案重建路线图（标准化单元主线与各板块去向） |
+
 | `CHANGELOG.md` | 版本历史/更新日志 |
 | `README.md` | 项目说明文档 |
 | `AGENTS.md` | AI 代理工作指南 |
