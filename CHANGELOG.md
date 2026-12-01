@@ -5,6 +5,7 @@
 ### Added
 - `qtclass/classroom/vibe-coding.md`：AI 编程班教学细节（一套任务两条走法）——教学细节自 brochure 归口 profile，主线仍住 brochure
 - `qtcloud/qtcloud-market.md`：量潮营销云业务档案——四区结构、先做头脑不做手、三线联动与站点两面，关键信息提炼自 journal 2026-12-01
+- `ROADMAP.md`：档案重建路线图——按标准化单元重建各业务工作档案；qtdata/qtclass 内容将转移，qtcloud/qtconsult 按新规范建设；README 文件说明表同步
 - `qtclass/learn/index.md`：实训学习业务方向档案（真实工作即课堂、学习方式、成长进度条、代金券制度、参与通道）
 - `qtclass/business/index.md`：合作方式（G 校企合作/B 企业培训与人才交付/C 个人学习）自 brochure/qtclass/index.md 迁入；qtclass 业务档案在 profile 集齐实践、招聘、合作三组
 
