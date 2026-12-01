@@ -20,4 +20,4 @@ AI 编程课的营销策略以学员做出来的案例为中心——三四个�
 
 ## 站点
 
-对外两面：market.cloud 卖产品，lite.market.cloud 投影业务档案；lite 已上架量潮云 Lite 功能列表，与课程云、众包云并列。
+对外两面：market.cloud.quanttide.com 卖产品，lite.market.cloud.quanttide.com 投影业务档案；lite 已上架量潮云 Lite 功能列表，与课程云、众包云并列。
