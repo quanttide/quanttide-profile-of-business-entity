@@ -4,7 +4,8 @@
 
 ### 新增
 
-- `qtclass/vibe-coding/videos/index.mp4`：AI 编程教学视频——把官网内容做成 PPT 样式的宣传片
+- `qtclass/vibe-coding/onboarding.md`：开课导览页——报名之后的下一步（导览视频、开课准备、本期节点、答疑渠道）
+- `qtclass/vibe-coding/videos/index.mp4`：AI 编程教学视频——把官网内容做成 PPT 样式
 
 ### 变更
 

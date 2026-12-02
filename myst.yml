@@ -3,5 +3,7 @@ project:
   title: 量潮科技工作档案
   description: 量潮科技工作档案
   license: CC-BY-4.0
+  static_files:
+    - qtclass/vibe-coding/videos
 site:
   template: book-theme
