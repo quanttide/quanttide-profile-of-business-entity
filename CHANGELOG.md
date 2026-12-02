@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### 变更
+
+- `qtclass/vibe-coding.md` 改为 `qtclass/vibe-coding/enrollment.md`：招生公告收进同主题目录，与班级材料同处
+
 ## [0.2.0] - 2026-12-01
 
 ### 新增
