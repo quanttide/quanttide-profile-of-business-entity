@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### 新增
+
+- `qtclass/vibe-coding/videos/index.mp4`：AI 编程教学视频——把官网内容做成 PPT 样式的宣传片
+
 ### 变更
 
 - `qtclass/vibe-coding.md` 改为 `qtclass/vibe-coding/enrollment.md`：招生公告收进同主题目录，与班级材料同处
