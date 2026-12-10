@@ -4,6 +4,7 @@
 
 ### 新增
 
+- `qtdata/psid/index.md`：PSID 数据集检索站档案——离线 HTML + sum stat、变量的年度可用性与覆盖情况、定位是做研究第一步的可行性分析
 - `qtclass/vibe-coding/onboarding.md`：开课导览页——报名之后的下一步（导览视频、开课准备、本期节点、答疑渠道）
 - `qtclass/vibe-coding/videos/index.mp4`：AI 编程教学视频——把官网内容做成 PPT 样式
 
