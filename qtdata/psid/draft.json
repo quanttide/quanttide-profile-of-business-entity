@@ -1,0 +1,122 @@
+[
+  {
+    "recipe": {
+      "slug": "psid-variable-coverage",
+      "name": "PSID 变量可用性采集",
+      "contract": "psid-variable-year",
+      "belongsTo": "dataset-profile 数据集档案",
+      "status": "wip",
+      "summary": "从 PSID 官网取变量清单与逐波次可用性，配上每个变量逐年的分布统计，整理成变量×年份的可用性与缺失率表，供研究者做可行性分析。",
+      "source": "https://psidonline.isr.umich.edu/",
+      "sourceLabel": "PSID 官网",
+      "acceptance": [
+        {
+          "id": "reachable",
+          "standard": "官网返回 200 且能解析出变量清单",
+          "check": "探一次入口并解析变量检索页",
+          "evidence": "状态码、耗时、解析出的变量数；被安全验证页挡住时写明被挡"
+        },
+        {
+          "id": "coverage",
+          "standard": "每个变量都有逐年行",
+          "check": "行数与变量数×波次数相减",
+          "evidence": "变量数、波次数、应有行数、实际行数、差值"
+        },
+        {
+          "id": "availability",
+          "standard": "标 false 的年份和官网清单对得上",
+          "check": "抽 3 个变量逐年比对官网 availability",
+          "evidence": "3 个变量的逐年结论与不一致处"
+        },
+        {
+          "id": "values-numeric",
+          "standard": "样本数、缺失率、统计值能解析为数字",
+          "check": "逐行解析，空值与解析失败分开数",
+          "evidence": "空值数、解析失败数、一个样本行"
+        },
+        {
+          "id": "provenance",
+          "standard": "每行写清来自哪份文档或哪个波次文件",
+          "check": "逐行核来源串，漏写波次文件即不通过",
+          "evidence": "异常行数与来源串样例"
+        }
+      ],
+      "input": [
+        {
+          "name": "variable",
+          "type": "string",
+          "doc": "变量名或变量族",
+          "constraint": "必填，多个以逗号分隔"
+        },
+        {
+          "name": "years",
+          "type": "string",
+          "doc": "波次年份范围，形如 1968-2023",
+          "constraint": "必填，缺省为该变量全部波次"
+        }
+      ],
+      "output": [
+        {
+          "name": "variable",
+          "type": "string",
+          "doc": "变量名",
+          "guarantee": "非空，与官网变量名逐字一致，不改写"
+        },
+        {
+          "name": "label",
+          "type": "string",
+          "doc": "变量标签",
+          "guarantee": "照官网原文，不翻译、不改写"
+        },
+        {
+          "name": "year",
+          "type": "integer",
+          "doc": "波次年份",
+          "guarantee": "不重复，按年份升序"
+        },
+        {
+          "name": "available",
+          "type": "boolean",
+          "doc": "该年是否有这个字段",
+          "guarantee": "与官网 availability 一致；不可用的年份也留行，标 false"
+        },
+        {
+          "name": "n",
+          "type": "integer",
+          "doc": "该年有效样本数",
+          "guarantee": "非负；取不到留空，不填 0"
+        },
+        {
+          "name": "missing_rate",
+          "type": "number",
+          "doc": "该年该变量缺失率",
+          "guarantee": "0–1，可解析为数字；缺测留空，不按上期补"
+        },
+        {
+          "name": "mean",
+          "type": "number",
+          "doc": "均值",
+          "guarantee": "连续变量才有；分类变量留空"
+        },
+        {
+          "name": "median",
+          "type": "number",
+          "doc": "中位数",
+          "guarantee": "连续变量才有；分类变量留空"
+        },
+        {
+          "name": "min",
+          "type": "number",
+          "doc": "最小值",
+          "guarantee": "连续变量才有；分类变量留空"
+        },
+        {
+          "name": "max",
+          "type": "number",
+          "doc": "最大值",
+          "guarantee": "连续变量才有；分类变量留空"
+        }
+      ]
+    }
+  }
+]
