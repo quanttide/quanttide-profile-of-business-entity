@@ -5,7 +5,8 @@
 ### 新增
 
 - `qtdata/mckinsey/`：麦肯锡营销案例档案——`index.md` 写需求（获取麦肯锡官网营销案例），`recipe.md` 抄线上配方页与配方清单，`recipes.json` 是 `/qtdata/recipes` 原始返回（未改写）
-- `qtdata/psid/`：PSID 数据集检索站档案——`index.md` 需求整理（数据源、已做加工、形态与代价、站点现状）；`recipe.md`/`recipe.json` 是变量可用性采集的初版配方（输入两项、交付十列、数据流四步、验收五关）
+- `qtdata/psid/`：PSID 数据集检索站档案——`index.md` 需求整理（数据源、已做加工、形态与代价、站点现状）；`recipe.md`/`recipe.json` 是变量可用性采集的配方（输入两项、交付十列、数据流四步、验收五关）
+- `qtdata/psid/recipe.json` 改为配方唯一定义：方案四段（目标、槽位、本单接入、步骤）与契约（输入、交付列、验收五关）合在同一份，不再按上下架两端各存一半
 - `qtclass/vibe-coding/onboarding.md`：开课导览页——报名之后的下一步（导览视频、开课准备、本期节点、答疑渠道）
 - `qtclass/vibe-coding/videos/index.mp4`：AI 编程教学视频——把官网内容做成 PPT 样式
 
