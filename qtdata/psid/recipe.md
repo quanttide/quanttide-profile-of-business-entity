@@ -2,7 +2,7 @@
 
 从 PSID 官网取变量清单与逐波次可用性，配上每个变量逐年的分布统计，整理成「变量 × 年份」的可用性与缺失率表——研究者据此判断手上的题目能不能用 PSID 做。
 
-上架载荷见 [draft.json](draft.json)，字段名与顺序照货架口径（与线上 `recipes.json` 那条逐键同形）；线上现有那条 CPI 长什么样，见 [mckinsey/recipe.md](../mckinsey/recipe.md)。
+上架载荷见 [recipe.json](recipe.json)，字段名与顺序照货架口径（与线上 `recipes.json` 那条逐键同形）；线上现有那条 CPI 长什么样，见 [mckinsey/recipe.md](../mckinsey/recipe.md)。
 
 ## 输入
 

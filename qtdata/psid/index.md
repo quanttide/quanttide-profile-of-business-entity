@@ -12,4 +12,4 @@
 
 曾设想把全球各大公开数据集都这样整理一遍；整理完 PSID 发现工作量太大，放弃了。做这个站点的初心，是提供一个做研究第一步可行性分析的地方。
 
-初版配方见 [draft.md](draft.md)（人读：输入两项、交付十列、数据流四步、验收五关）与 [draft.json](draft.json)（上架载荷，与线上 `recipes.json` 那条逐键同形）。
+初版配方见 [recipe.md](recipe.md)（人读：输入两项、交付十列、数据流四步、验收五关）与 [recipe.json](recipe.json)（上架载荷，与线上 `recipes.json` 那条逐键同形）。
