@@ -4,15 +4,15 @@
 
 ### 新增
 
-- `qtdata/mckinsey/`：麦肯锡营销案例档案——`index.md` 写需求（获取麦肯锡官网营销案例），`recipe.md` 抄线上配方页与配方清单，`recipes.json` 是 `/qtdata/recipes` 原始返回（未改写）
-- `qtdata/psid/`：PSID 数据集检索站档案——`index.md` 需求整理（数据源、已做加工、形态与代价、站点现状）；`recipe.md`/`recipe.json` 是变量可用性采集的配方（输入两项、交付十列、数据流四步、验收五关）
-- `qtdata/psid/recipe.json` 改为配方唯一定义：方案四段（目标、槽位、本单接入、步骤）与契约（输入、交付列、验收五关）合在同一份，不再按上下架两端各存一半
+- `qtdata/market-management/`：营销管理类别的麦肯锡营销案例配方——`mckinsey.md` 写需求与配方全文（目标、本单接入、步骤、验收标准、输入与交付五列），`mckinsey.json` 是这条配方在上架载荷里的样子（与线上逐键同形）
+- `qtdata/economic-modelling/`：经济建模类别的 PSID 变量可用性采集配方——`psid.md` 写需求与配方说明（输入两项、交付十列、数据流四步、验收五关），`psid.json` 是配方唯一定义：方案四段（目标、槽位、本单接入、步骤）与契约（输入、交付列、验收五关）合在同一份，不再按上下架两端各存一半
 - `qtclass/vibe-coding/onboarding.md`：开课导览页——报名之后的下一步（导览视频、开课准备、本期节点、答疑渠道）
 - `qtclass/vibe-coding/videos/index.mp4`：AI 编程教学视频——把官网内容做成 PPT 样式
 
 ### 变更
 
 - `qtclass/vibe-coding.md` 改为 `qtclass/vibe-coding/enrollment.md`：招生公告收进同主题目录，与班级材料同处
+- `qtdata/` 目录约定定下：每个文件夹是一个类别，每个文件是一条数据配方，同名 `.md` 是人读版、`.json` 是上架载荷
 
 ## [0.2.0] - 2026-12-01
 
