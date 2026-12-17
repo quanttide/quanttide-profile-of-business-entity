@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### 新增
+
+- `qtclass/big-data-practice.md`：量潮课堂大数据导论实践课任务书（CPP 背景、对象存储/ClickHouse/Python 技术栈、指数算法、验收与开发规范），自 quanttide-course 领域 gallery 迁入
+
 ## [0.2.1] - 2026-12-15
 
 ### 新增
